@@ -1,0 +1,4 @@
+BlurTest:testBurn() (gas: 56784)
+BlurTest:testMint() (gas: 68239)
+BlurTest:testPause() (gas: 22109)
+BlurTest:testUnpause() (gas: 75183)
